@@ -1,0 +1,17 @@
+{
+  "name": "aut-markdown-pandoc-doc-converter",
+  "displayName": "Converting Markdown, DOCX, HTML, and LaTeX Documents with Pandoc (Chuyển đổi tài liệu Markdown, DOCX, HTML và LaTeX chuyên nghiệp với Pandoc)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/aut-markdown-pandoc-doc-converter",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Converting Markdown, DOCX, HTML, and LaTeX Documents with Pandoc | Chuyển đổi tài liệu Markdown, DOCX, HTML và LaTeX chuyên nghiệp với Pandoc - Xây dựng quy trình chuyển đổi tài liệu",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply aut-markdown-pandoc-doc-converter (Chuyển đổi tài liệu Markdown, DOCX, HTML và LaTeX chuyên nghiệp với Pandoc) to my current task",
+    "Validate inputs and checklist for aut-markdown-pandoc-doc-converter"
+  ]
+}
